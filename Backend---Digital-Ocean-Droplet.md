@@ -9,7 +9,7 @@
 * If this does occur again, do `journalctl --vacuum-time=10d` to clear all logs except the most recent 10 days.
 
 ## 2. 502 Gateway Error
-* `pm2` should not go down, but if it does, rerun the flamingo instance on port 1919 by running
+* pm2 should not go down, but if it does, rerun the flamingo instance on port 1919 by running
 ```
 cd /home/dailybruin/actions-runner/_work/flamingo/flamingo
 pm2 delete all
